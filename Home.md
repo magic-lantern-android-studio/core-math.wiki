@@ -6,3 +6,6 @@ Additional Magic Lantern Android Studio Organization documentation can be found 
 
 The following wiki documentation for the Android platform is available:
 * [Android Developer Home Page](https://github.com/magic-lantern-android-studio/mle-documentation/wiki/Android-Developer-Home-Page)
+
+# core-math Documentation
+* [[Developer Home Page]]
