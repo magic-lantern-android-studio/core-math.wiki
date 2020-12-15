@@ -9,7 +9,7 @@ To build the Magic Lantern Core Math library, ***mlmath.jar***, open the existin
 
 ### Export Jars
 
-Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"core-math->:app->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *mlmath.jar* library will be created in the project's *"app/release"* directory.
+Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"core-math->app->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *mlmath.jar* library will be created in the project's *"app/release"* directory.
 
 #### Export Sources Jar
 
