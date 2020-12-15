@@ -13,7 +13,7 @@ Export the jar by running the **"exportJar"** Gradle task. To do this, open the 
 
 #### Export Sources Jar
 
-The source files may also be exported to a jar by running the "exportSourcesJar" Gradle task. To do this, open the "Gradle" window and navigate to the "core-math->app->Tasks->other" folder. There you should see an "exportSourcesJar" task; run the task by selecting it (double-click). The mlmath-sources.jar library will be created in the project's "app/release" directory.
+The source files may also be exported to a jar by running the **"exportSourcesJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"core-math->app->Tasks->other"** folder. There you should see an **"exportSourcesJar"** task; run the task by selecting it (double-click). The *mlmath-sources.jar* library will be created in the project's *"app/release"* directory.
 
 ### Stage Jars
 
