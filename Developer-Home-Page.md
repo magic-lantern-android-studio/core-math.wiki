@@ -2,6 +2,10 @@ This page provides information on developing the Magic Lantern Android Studio ml
 
 # Table of Contents
 
+* [Build Core Math Utility Library](#build-core-math-utility-library)
+  * [Export Jars](#export-jars)
+* [Unit Testing](#unit-testing)
+
 ## Build Core Math Utility Library
 To build the Magic Lantern Core Math library, ***mlmath.jar***, open the existing Android Studio project found at **"~/MagicLantern/core-math"**. In the Android Studio launch screen, select **"Open an existing Android Studio project"**. In the **"Open File or Project"** dialog panel, navigate to *"~/MagicLantern/core-math"* directory and select **"OK"**. This will bring up the main Android Studio IDE, showing the *"core-math"* project in the **"Project"** window (you may need to expand this Window to see the project). By default, the project should successfully build.
 
@@ -40,3 +44,7 @@ Staging core-math...
 	Updating titles-cubetest
 ...Done
 ~~~
+
+## Unit Testing
+
+Unit tests exist for the core-math library, **mlmath**.
