@@ -4,6 +4,8 @@ This page provides information on developing the Magic Lantern Android Studio ml
 
 * [Build Core Math Utility Library](#build-core-math-utility-library)
   * [Export Jars](#export-jars)
+    * [Export Source Jar](#export-source-jar)
+  * [Stage Jars](#stage-jars)
 * [Unit Testing](#unit-testing)
 
 ## Build Core Math Utility Library
