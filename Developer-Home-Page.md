@@ -1,4 +1,4 @@
-This page provides information on developing the Magic Lantern Android Studio mlmath library.
+This page provides information on developing the Magic Lantern Android Studio **mlmath.jar** library.
 
 # Table of Contents
 
